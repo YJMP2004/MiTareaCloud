@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestor de tareas</title>
+
+    <!-- Conexión con CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 MiTareaCloud ✨</h1>
+        <p>Tu gestor personal de tareas en la nube</p>
+    </header>
+
+    <main>
+
+        <h2>Mis tareas</h2>
+
+        <p>Agrega y organiza tus actividades.</p>
+
+        <form id="taskForm">
+
+            <input
+                id="taskInput"
+                type="text"
+                placeholder="Escribe una nueva tarea..."
+                
+            >
+
+            <button type="submit">Agregar tarea</button>
+
+        </form>
+
+        <h3>Lista de actividades</h3>
+
+        <ul id="taskList"></ul>
+
+        <p id="counter">Tareas pendientes: 0</p>
+
+    </main>
+
+    <footer>
+        <p>Proyecto académico - Servicio Cloud </p>
+    </footer>
+
+    <!-- Conexión con JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

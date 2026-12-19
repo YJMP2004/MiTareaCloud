@@ -1,0 +1,140 @@
+
+/* Configuración general */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #1e293b;
+}
+
+/* Encabezado */
+
+header {
+    background: #f0e9f1;
+    color: rgb(8, 0, 0);
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Contenedor principal */
+
+main {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #0001;
+}
+
+h2 {
+    color: #3346a8;
+}
+
+/* Formulario */
+
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input {
+    flex: 1;
+    min-width: 180px;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+/* Botones */
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #f194e5;
+    color: rgb(14, 0, 0);
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a8b4ee;
+}
+
+/* Lista de tareas */
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    margin: 10px 0;
+    background: #f1f5f9;
+    border-radius: 8px;
+    list-style: none;
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Tareas completadas */
+
+li.done span {
+    text-decoration: line-through;
+    color: #020000;
+}
+
+/* Botón eliminar */
+
+.delete {
+    background: #ec6472;
+}
+
+.delete:hover {
+    background: #ec5060;
+}
+
+/* Pie de página */
+
+footer {
+    text-align: center;
+    color: #040005;
+    padding: 20px;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+
+    main {
+        margin: 20px;
+        padding: 18px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form button {
+        width: 100%;
+    }
+
+}
